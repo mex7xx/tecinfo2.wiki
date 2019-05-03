@@ -11,5 +11,5 @@ https://circuits4you.com/2018/01/02/esp8266-timer-ticker-example/
 - **TIM_DIV16 = 1**  : 5MHz (5 ticks/us - 1677721.4 us max)
 - **TIM_DIV256 = 3** : 312.5Khz (1 tick = 3.2us - 26843542.4 us max)
 
-#define TIM_SINGLE	0 //on interrupt routine you need to write a new value to start the timer again
-#define TIM_LOOP	1 //on interrupt the counter will start with the same value again
+- #define TIM_SINGLE	0 //on interrupt routine you need to write a new value to start the timer again
+- #define TIM_LOOP	1 //on interrupt the counter will start with the same value again
